@@ -1,1 +1,2 @@
 Bienvenido a Git y aprende paso a paso
+Estoy aprendiendo a utilizar git stash
